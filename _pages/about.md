@@ -103,7 +103,7 @@ News
 <ul style="list-style: none;">
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-12]</span> Our work on quantum-assisted task offloading and resource allocation in satellite-aerial-terrestrial integrated Networks was accepted by the IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
+    <span class="date-tag blue">[2024-12]</span> Our work on quantum-assisted task offloading and resource allocation in satellite-aerial-terrestrial integrated networks was accepted by the IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
   </li>
   
   <li>
