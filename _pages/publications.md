@@ -65,6 +65,11 @@ IEEE Transactions on Network Science and Engineering (TNSE), vol. 11, no. 6, pp.
 <ul style="list-style-type: disc; padding-left: 20px; margin-top: 10px;">
 
 <li style="margin-bottom: 6px; color: black;">
+C. Xia*, <strong>Y. Zhang</strong>, T. Zhang, Y. Peng, X. Wang,
+"LLM-Guided Multi-Agent Reinforcement Learning for Portfolio Management", Association for the Advancement of Artificial Intelligence (AAAI), Montreal, Canada, Feb. 16-23, 2027
+</li>
+
+<li style="margin-bottom: 6px; color: black;">
 A. Neupane*, O. Uche*, S. Ansari*, Q. Li, and <strong>Y. Zhang</strong>,
 "Foundation Model-Guided Probability Fusion for Enhancing Semi-Supervised Learning in Skin Lesion Diagnosis",
 International Conference on
