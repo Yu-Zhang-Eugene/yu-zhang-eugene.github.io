@@ -30,33 +30,33 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-11]</span> Two of our papers, <em>"Bounding and Suppressing What Syndrome Telemetry Reveals About a Stored Quantum State"</em> and <em>"Matching Shot Bounds for Testing Noisy Quantum Devices Against Classical Surrogates"</em> were accepted by International Conference on Computing, Networking and Communications (ICNC'27).
+    <span class="date-tag blue">[2026-12]</span> Our paper on LLM-guided multi-agent reinforcement learning for stock investment : ) was accepted by the Association for the Advancement of Artificial Intelligence (<span style="color: #222222; font-weight: 600;">AAAI'27</span>).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-11]</span> Two of our papers, <em>"Bounding and Suppressing What Syndrome Telemetry Reveals About a Stored Quantum State"</em> and <em>"Matching Shot Bounds for Testing Noisy Quantum Devices Against Classical Surrogates"</em> were accepted by International Conference on Computing, Networking and Communications (ICNC'27).
+    <span class="date-tag blue">[2026-11]</span> Our two papers, focusing on privacy leakage from quantum syndrome telemetry and testing noisy quantum devices against classical surrogates, respectively, were accepted by the International Conference on Computing, Networking and Communications (ICNC'27).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-10]</span> Two of our papers, <em>"HealthSpec: Efficient LLM Inference via Speculative Decoding for Healthcare"</em> and <em>"Foundation Model-Guided Probability Fusion for Enhancing Semi-Supervised Learning in Skin Lesion Diagnosis"</em> were accepted by International Conference on Intelligent Sensing, Communication and Computing (ICISCC'26)! <em>Special congratulations to my undergraduate students Abhinav Neupane, Shamshad Ansari, and Ogechi Uche on their first research paper!</em>
+    <span class="date-tag blue">[2026-10]</span> Our two papers, focusing on efficient LLM inference for healthcare and foundation model-guided semi-supervised learning for skin lesion diagnosis, respectively, were accepted by the International Conference on Intelligent Sensing, Communication and Computing (ICISCC'26)! <em>Special congratulations to my undergraduate students Abhinav Neupane, Shamshad Ansari, and Ogechi Uche on their first research paper!</em>
   </li>
 
 
   <li>
     <img src="/images/celebration.png" alt="news" class="news-icon-img">
-    <span class="date-tag orange">[2026-09]</span> I am invited to serve as an organizing committee co-chair for the workshop <em>"Generative AI and Distributed Intelligence: Computing, Networking, and Applications"</em> at International Conference on Intelligent Sensing, Communication and Computing (ICISCC). We are pleased to invite submissions to our workshop!
+    <span class="date-tag orange">[2026-09]</span> I am invited to serve as an organizing committee co-chair for the workshop <em>"Generative AI and Distributed Intelligence: Computing, Networking, and Applications"</em> at the International Conference on Intelligent Sensing, Communication and Computing (ICISCC). We are pleased to invite submissions to our workshop!
   </li>
 
   <li>
     <img src="/images/celebration.png" alt="news" class="news-icon-img">
-    <span class="date-tag orange">[2026-06]</span> I am invited to serve as a TPC member for the workshop <em>"Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G"</em> at IEEE Vehicular Technology Conference (VTC2026-Fall).
+    <span class="date-tag orange">[2026-06]</span> I am invited to serve as a TPC member for the workshop <em>"Reconfigurable Multi-Functional Intelligent and Holographic Surfaces for 6G"</em> at the IEEE Vehicular Technology Conference (VTC2026-Fall).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2026-04]</span> Our paper <em>"Multipartite Entanglement Routing in the Integrated Ground-Satellite Quantum Networks"</em> was accepted by International Conference on Computer Communications and Networks (ICCCN'26).
+    <span class="date-tag blue">[2026-04]</span> Our work on multipartite entanglement routing in satellite quantum networks was accepted by the International Conference on Computer Communications and Networks (ICCCN'26).
   </li>
   
   <li>
@@ -72,7 +72,7 @@ News
 <ul style="list-style: none;">
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-09]</span> Our paper <em>"Online Client Scheduling and Resource Allocation for Efficient Federated Edge Learning"</em> was accepted by IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
+    <span class="date-tag blue">[2025-09]</span> Our work on federated edge learning was accepted by the IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
   </li>
   
   <li>
@@ -87,12 +87,12 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-07]</span> Our paper <em>"Heterogeneity-Aware Resource Allocation and Topology Design for Hierarchical Federated Edge Learning"</em> was accepted by IEEE Internet of Things Journal (<span style="color: #222222; font-weight: 600;">IoT-J</span>).
+    <span class="date-tag blue">[2025-07]</span> Our work on hierarchical federated edge learning was accepted by the IEEE Internet of Things Journal (<span style="color: #222222; font-weight: 600;">IoT-J</span>).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2025-05]</span> Our paper <em>"Efficient Entanglement Routing for Satellite-Aerial-Terrestrial Quantum Networks"</em> was accepted by International Conference on Computer Communications and Networks (ICCCN'25).
+    <span class="date-tag blue">[2025-05]</span> Our work on entanglement routing for satellite-aerial-terrestrial quantum networks was accepted by the International Conference on Computer Communications and Networks (ICCCN'25).
   </li>
 </ul>
 </details>
@@ -103,17 +103,17 @@ News
 <ul style="list-style: none;">
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-12]</span> Our paper <em>"Quantum-Assisted Online Task Offloading and Resource Allocation in MEC-Enabled Satellite-Aerial-Terrestrial Integrated Networks"</em> was accepted by IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
+    <span class="date-tag blue">[2024-12]</span> Our work on quantum-assisted task offloading and resource allocation in satellite-aerial-terrestrial integrated Networks was accepted by the IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
   </li>
   
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-07]</span> Our paper <em>"Quantum-Assisted Joint Virtual Network Function Deployment and Maximum Flow Routing for Space Information Networks"</em> was accepted by IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
+    <span class="date-tag blue">[2024-07]</span> Our work on quantum-assisted VNF and routing for space information networks was accepted by the IEEE Transactions on Mobile Computing (<span style="color: #222222; font-weight: 600;">TMC</span>).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-07]</span> Our work on quantum-assisted network function deployment and routing was accepted by IEEE Transactions on Network Science and Engineering (<span style="color: #222222; font-weight: 600;">TNSE</span>).
+    <span class="date-tag blue">[2024-07]</span> Our work on quantum-assisted caching and power allocation in satellite-terrestrial networks was accepted by the IEEE Transactions on Network Science and Engineering (<span style="color: #222222; font-weight: 600;">TNSE</span>).
   </li>
 
   <li>
@@ -123,7 +123,7 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-03]</span> Our work on resource management for UAV-enabled mobile edge computing was accepted by IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
+    <span class="date-tag blue">[2024-03]</span> Our work on resource management for UAV-enabled mobile edge computing was accepted by the IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
   </li>
 </ul>
 </details>
