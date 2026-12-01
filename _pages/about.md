@@ -35,6 +35,11 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
+    <span class="date-tag blue">[2025-11]</span> Two of our papers, <em>"Bounding and Suppressing What Syndrome Telemetry Reveals About a Stored Quantum State"</em> and <em>"Matching Shot Bounds for Testing Noisy Quantum Devices Against Classical Surrogates"</em> were accepted by International Conference on Computing, Networking and Communications (ICNC'27).
+  </li>
+
+  <li>
+    <img src="/images/newspaper.png" alt="news" class="news-icon-img">
     <span class="date-tag blue">[2025-10]</span> Two of our papers, <em>"HealthSpec: Efficient LLM Inference via Speculative Decoding for Healthcare"</em> and <em>"Foundation Model-Guided Probability Fusion for Enhancing Semi-Supervised Learning in Skin Lesion Diagnosis"</em> were accepted by International Conference on Intelligent Sensing, Communication and Computing (ICISCC'26)! <em>Special congratulations to my undergraduate students Abhinav Neupane, Shamshad Ansari, and Ogechi Uche on their first research paper!</em>
   </li>
 
@@ -108,17 +113,17 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-07]</span> Our paper <em>"Quantum-Assisted Joint Caching and Power Allocation for Integrated Satellite-Terrestrial Networks"</em> was accepted by IEEE Transactions on Network Science and Engineering (<span style="color: #222222; font-weight: 600;">TNSE</span>).
+    <span class="date-tag blue">[2024-07]</span> Our work on quantum-assisted network function deployment and routing was accepted by IEEE Transactions on Network Science and Engineering (<span style="color: #222222; font-weight: 600;">TNSE</span>).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-06]</span> Our paper <em>"Semi-Supervised Federated Learning for Accessing Building Damage from Satellite Imagery"</em> was accepted by IEEE International Conference on Communications (ICC'24).
+    <span class="date-tag blue">[2024-06]</span> Our work on federated learning for satellite-based building damage assessment was accepted by the IEEE International Conference on Communications (ICC'24).
   </li>
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-03]</span> Our paper <em>"Energy-Efficient Resource Management for Multi-UAV-Enabled Mobile Edge Computing"</em> was accepted by IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
+    <span class="date-tag blue">[2024-03]</span> Our work on resource management for UAV-enabled mobile edge computing was accepted by IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
   </li>
 </ul>
 </details>
