@@ -73,14 +73,14 @@ C. Xia*, <strong>Y. Zhang</strong>, T. Zhang, Y. Peng, X. Wang,
 A. Neupane*, O. Uche*, S. Ansari*, Q. Li, and <strong>Y. Zhang</strong>,
 "Foundation Model-Guided Probability Fusion for Enhancing Semi-Supervised Learning in Skin Lesion Diagnosis",
 International Conference on
-Intelligent Sensing, Communication and Computing (ICISCC), Changsha, China, November 20-22, 2026
+Intelligent Sensing, Communication and Computing (ICISCC), Changsha, China, Nov. 20-22, 2026
 </li>
 
 <li style="margin-bottom: 6px; color: black;">
 A. Neupane*, S. Ansari*, O. Uche*, Q. Li, and <strong>Y. Zhang</strong>,
 "HealthSpec: Efficient LLM Inference via Speculative Decoding for Healthcare",
 International Conference on
-Intelligent Sensing, Communication and Computing (ICISCC), Changsha, China, November 20-22, 2026
+Intelligent Sensing, Communication and Computing (ICISCC), Changsha, China, Nov. 20-22, 2026
 </li>
 
 <li style="margin-bottom: 6px; color: black;">
@@ -140,10 +140,6 @@ X. Guo, <strong>Y. Zhang</strong>, Y. Gong, L. Fan, Y. Wang, Z. Han, and Y. Guo,
 "Stochastic Infrastructure Planning for Entanglement Distribution in Integrated Ground–Satellite Quantum Networks"
 </li>
 
-<li style="margin-bottom: 6px; color: black;">
-C. Xia*, <strong>Y. Zhang</strong>, Tong Zhang, and X. Wang,
-"LLM-Guided Multi-Agent Reinforcement Learning for Portfolio Management"
-</li>
 
 <li style="margin-bottom: 6px; color: black;">
 C. Xia*, <strong>Y. Zhang</strong>, and X. Wang,
