@@ -30,7 +30,7 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2026-12]</span> Our paper on LLM-guided multi-agent reinforcement learning for stock investment : ) was accepted by the Association for the Advancement of Artificial Intelligence (<span style="color: #222222; font-weight: 600;">AAAI'27</span>).
+    <span class="date-tag blue">[2026-12]</span> Our paper on LLM-guided multi-agent reinforcement learning for stock investment was accepted by the Association for the Advancement of Artificial Intelligence (<span style="color: #222222; font-weight: 600;">AAAI'27</span>), main technical track (<span style="color: #222222; font-weight: 600;">Acceptance rate: 5545/ 42,024 = 13.2%</span>).
   </li>
 
   <li>
