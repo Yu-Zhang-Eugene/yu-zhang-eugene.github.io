@@ -13,11 +13,14 @@ I am an assistant professor in the Mathematics & Computer Science Department at 
 
 Research Interests
 ======
-_“Enjoy life, stay curious, and make research an adventure.”_<br>
+6G in the air, LLMs in the game, <br>
+quantum on the rise, optimization sets the frame. <br>
+Federated when we share, connected as we grow, <br>
+stay curious, enjoy the ride, and follow where ideas go. <br>
+Let every question open one more door, <br>
+and let research be the adventure worth exploring more. <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _-- A nameless researcher_
-
-My current research focuses on Large Language Models (LLMs), Quantum Computing and Communication, Federated Learning (FL), optimization, and their applications to IoT devices and space-air-ground integrated networks (SAGINs).
-
 <p>&nbsp;</p>
 
 
