@@ -122,7 +122,7 @@ News
 
   <li>
     <img src="/images/newspaper.png" alt="news" class="news-icon-img">
-    <span class="date-tag blue">[2024-03]</span> Our work on resource management for UAV-enabled mobile edge computing was accepted by the IEEE Transactions on Vehicular Technology (<span style="color: #222222; font-weight: 600;">TVT</span>).
+    <span class="date-tag blue">[2024-03]</span> Our work on resource management for UAV-enabled mobile edge computing was accepted by the IEEE Transactions on Vehicular Technology (<span style="color: #D85C5C;">TVT</span>).
   </li>
 </ul>
 </details>
